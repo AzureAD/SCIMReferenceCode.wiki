@@ -1,3 +1,3 @@
-# SCIM ReferenceCode Wiki
+# SCIM Reference Code Wiki
 
 Welcome to the SCIMReferenceCode wiki!
