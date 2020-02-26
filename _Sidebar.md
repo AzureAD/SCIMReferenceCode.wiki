@@ -1,2 +1,3 @@
 ### Getting Started
-* Deploy the sample code
+* Test using your machine
+* Deploy on Azure
