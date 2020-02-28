@@ -15,7 +15,6 @@
 
 ### Contribute
 * [Contributing overview](https://github.com/AzureAD/SCIMReferenceCode/wiki/Contributing-Overview)
-### Releases
 
 ### Other Resources
 
