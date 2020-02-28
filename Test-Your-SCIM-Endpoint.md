@@ -27,7 +27,7 @@ All the endpoints are are at the **{host}/scim/** directory and can be interacte
     * **If hosting the endpoint in Azure**:
         |Variable|Value|
         |---|---|
-        |Server|scimreferenceapi19.azurewebsites.net|
+        |Server|Input your SCIM URL|
         |Port|(* leave it blank)|
         |API|scim|
 
