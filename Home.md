@@ -1,7 +1,5 @@
 # SCIM Reference Code Wiki
 
-Welcome to the System for Cross-domain Identity Management (SCIM) Reference Code wiki!
-
 [[images/SCIM_B-and-W_792x270.jpg]]
 
 ## What is SCIM?

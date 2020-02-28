@@ -2,8 +2,8 @@
 
 * [Home](https://github.com/AzureAD/SCIMReferenceCode/wiki)
 * [Test Your SCIM Endpoint](https://github.com/AzureAD/SCIMReferenceCode/wiki/Test-Your-SCIM-Endpoint)
-* [Deploy on Azure App Service](https://github.com/AzureAD/SCIMReferenceCode/wiki/Deploy-on-Azure-App-Service)
-* [Configure Azure AD Provisioning](https://github.com/AzureAD/SCIMReferenceCode/wiki/Configure-Azure-AD-Provisioning)
+* [Deploy on Azure App Service](https://github.com/AzureAD/SCIMReferenceCode/wiki/Deploy-on-Azure-App-Serv
+* [Integrate with the Azure AD Provisioning service](https://docs.microsoft.com/azure/active-directory/app-provisioning/use-scim-to-provision-users-and-groups#step-4-integrate-your-scim-endpoint-with-the-azure-ad-scim-client)
 
 ### Advanced Topics
 

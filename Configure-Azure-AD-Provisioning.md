@@ -1,1 +1,0 @@
-# Configure Azure AD Provisioning
