@@ -1,7 +1,7 @@
 ### Getting Started
 
 * [Home](https://github.com/AzureAD/SCIMReferenceCode/wiki)
-* [Deploy on Azure App Service](https://github.com/AzureAD/SCIMReferenceCode/wiki/Deploy-on-Azure-App-Service.md)
+* [Deploy on Azure App Service](https://github.com/AzureAD/SCIMReferenceCode/wiki/Deploy-on-Azure-App-Service)
 * [Test Your SCIM Endpoint](https://github.com/AzureAD/SCIMReferenceCode/wiki/Test-Your-SCIM-Endpoint)
 * [Integrate with the Azure AD Provisioning service](https://docs.microsoft.com/azure/active-directory/app-provisioning/use-scim-to-provision-users-and-groups#step-4-integrate-your-scim-endpoint-with-the-azure-ad-scim-client)
 
@@ -13,7 +13,7 @@
 * Deploy on Docker Containers
 
 ### Contribute
-* [Contributing overview](https://github.com/AzureAD/SCIMReferenceCode/wiki/Contributing-Overview.md)
+* [Contributing overview](https://github.com/AzureAD/SCIMReferenceCode/wiki/Contributing-Overview)
 ### Releases
 
 ### Other Resources
