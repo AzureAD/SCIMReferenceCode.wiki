@@ -13,7 +13,7 @@
 * Deploy on Docker Containers
 
 ### Contribute
-* [Contributing overview](https://github.com/AzureAD/SCIMReferenceCode/blob/master/Contributing-Overview.md)
+* [Contributing overview](https://github.com/AzureAD/SCIMReferenceCode/wiki/Contributing-Overview.md)
 ### Releases
 
 ### Other Resources
