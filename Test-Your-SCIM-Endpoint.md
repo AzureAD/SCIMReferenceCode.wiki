@@ -8,7 +8,7 @@ All the endpoints are are at the **{host}/scim/** directory and can be interacte
 
 1. Download the [Postman client](https://www.getpostman.com/downloads/).
 2. Import the Postman collection by copying the link [https://aka.ms/ProvisioningPostman](https://aka.ms/ProvisioningPostman) and pasting it into Postman as shown below:
-    [[images/postman-collection.png]]
+    ![](images/postman-collection.png)
 3. Create a Postman environment for testing by specifying the following variables below:
     * **If running the project locally using IIS Express**:
         |Variable|Value|
