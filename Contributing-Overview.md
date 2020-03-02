@@ -1,8 +1,9 @@
-# Contributing overviewTest Your SCIM Endpoint
+# Contributing Overview
 
 The SCIMReferenceCode welcomes new contributors. This document will guide you through the process.
 
 #### Decide on which branch to create
+
 Bug fixes for the current stable version need to go to 'master' branch.
 
 If you need to contribute to a different branch, please contact us first (open an issue).
@@ -14,6 +15,7 @@ In case of doubt, open an issue in the [issue tracker](https://github.com/AzureA
 Especially do so if you plan to work on a major change in functionality. Nothing is more frustrating than seeing your hard work go to waste because your vision does not align with our goals for the SDK.
 
 #### Branch
+
 Okay, so you have decided on the proper branch. Create a feature branch and start hacking:
 
 ```
@@ -21,6 +23,7 @@ Okay, so you have decided on the proper branch. Create a feature branch and star
 $ git checkout -b my-feature-branch 
 
 ```
+
 #### Commit
 
 Make sure git knows your name and email address:
@@ -56,6 +59,7 @@ The header line should be meaningful; it is what other people see when they run 
 Check the output of `git log --oneline files_that_you_changed` to find out what directories your changes touch.
 
 #### Rebase
+
 Use `git rebase` (not `git merge`) to sync your work from time to time.
 
 ```
