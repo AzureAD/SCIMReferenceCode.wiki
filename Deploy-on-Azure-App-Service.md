@@ -8,4 +8,5 @@ The SCIM reference code can be deployed locally, hosted on a server on prem, or 
 4. The Solution Explorer should open. Navigate to **Microsoft.SCIM.sln** view by double-clicking on it.
 5. Right-click **Microsoft.SCIM.WebHostSample** and select publish.
 6. Navigate through the app service publishing dialog.
-7. That's it! Your SCIM endpoint is now published and you can use the URL provided to [test](https://github.com/AzureAD/SCIMReferenceCode/wiki/Test-Your-SCIM-Endpoint) your SCIM endpoint.
+7. Navigate to the application in **Azure App Services** > **Configuration** add the environment variable. 
+8. That's it! Your SCIM endpoint is now published and you can use the URL provided to [test](https://github.com/AzureAD/SCIMReferenceCode/wiki/Test-Your-SCIM-Endpoint) your SCIM endpoint.
