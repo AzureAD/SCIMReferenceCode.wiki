@@ -4,6 +4,14 @@ Provided below are test cases that you can use to ensure that your SCIM endpoint
 
 All the endpoints are are at the **{host}/scim/** directory and can be interacted with standard HTTP requests. The **/scim/** route can be modified in the **ControllerConstant.cs** file located in **AzureADProvisioningSCIMreference > ScimReferenceApi > Controllers**.
 
+## Run the Solution Locally
+
+1. Click **"Clone or download"** and click **"Open in Desktop"** OR copy the link.
+2. If you chose to copy the link, open Visual Studio and choose **"Clone or check out code**.
+3. Use the copied link from Github to make a local copy of all files.
+4. The Solution Explorer should open. Navigate to **Microsoft.SCIM.sln** view by double-clicking on it.
+5. Click **IIS Express** to execute. The project will launch as a web page with the local host URL.
+
 ## Configure Postman
 
 1. Download the [Postman client](https://www.getpostman.com/downloads/).
@@ -27,7 +35,7 @@ All the endpoints are are at the **{host}/scim/** directory and can be interacte
     * **If hosting the endpoint in Azure**:
         |Variable|Value|
         |---|---|
-        |Server|Input your SCIM URL|
+        |Server|(Input your SCIM URL)|
         |Port|(* leave it blank)|
         |API|scim|
 

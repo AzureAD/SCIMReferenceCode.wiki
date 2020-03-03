@@ -1,12 +1,23 @@
 # Deploy on Azure App Service
 
-The SCIM reference code can be deployed locally, hosted on a server on prem, or in a service such as Azure App Services. The instructions below show you how to host the SCIM endpoint in the cloud using [Visual Studio 2019](https://visualstudio.microsoft.com/downloads/) and [Azure App Services](https://docs.microsoft.com/en-us/azure/app-service/).
+The SCIM reference code can be deployed locally, hosted on a server on premises, or in a service such as Azure App Services. The instructions below show you how to host the SCIM endpoint in the cloud using [Visual Studio 2019](https://visualstudio.microsoft.com/downloads/) and [Azure App Services](https://docs.microsoft.com/en-us/azure/app-service/).
 
-1. Click "Clone or Download" and click "Open in Desktop" or copy the link provided [here](https://github.com/AzureAD/SCIMReferenceCode).
-2. If you chose to copy the link, open Visual Studio 2019 and choose "Clone and check out code."
-3. Use the copied link from Github to make a local copy of all files.
-4. The Solution Explorer should open. Navigate to **Microsoft.SCIM.sln** view by double-clicking on it.
-5. Right-click **Microsoft.SCIM.WebHostSample** and select publish.
-6. Navigate through the app service publishing dialog.
-7. Navigate to the application in **Azure App Services** > **Configuration** add the environment variable. 
-8. That's it! Your SCIM endpoint is now published and you can use the URL provided to [test](https://github.com/AzureAD/SCIMReferenceCode/wiki/Test-Your-SCIM-Endpoint) your SCIM endpoint.
+Test the solution locally using the steps described in [Test Your SCIM Endpoint](Test-Your-SCIM-Endpoint).
+
+## Deploy to Azure App Service
+
+1. Open Visual Studio and sign into the account that has access to your hosting resources.
+2. While in the **Microsoft.SCIM.sln** view, right-click the **Microsoft.SCIM.WebHostSample** file in the Solution Explorer and select **"Publish"**.
+    [[images/CloudPublish.png]]
+3. Click create profile. Make sure **App Service** and **"Create new"** is selected.
+    [[images/CloudPublish2.png]]
+4. Walk through the options in the dialog.
+5. Rename the app to a desired name of your choice. The name is used for both the app name and the SCIM Endpoint URL.
+    [[images/CloudPublish3.png]]
+6. Select the resource group and plan you would like to use and click **"Publish"**.
+7. Navigate to the application in **Azure App Services** > **Configuration**, click on ** ** to add the environment variable ***Token__TokenIssuer***.
+    [[]]
+
+That's it! Your SCIM endpoint is now published and you can use the Azure App Service URL to [Test Your SCIM Endpoint](Test-Your-SCIM-Endpoint) your SCIM endpoint.
+
+All the endpoints are are at the **{host}/scim/** directory and can be interacted with standard HTTP requests. The **/scim/** route can be modified in the **ControllerConstant.cs** file located in **AzureADProvisioningSCIMreference > ScimReferenceApi > Controllers**.

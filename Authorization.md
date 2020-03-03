@@ -52,5 +52,6 @@ The default token validation code is configured to use a token issued by Azure A
 ```
 
 > **NOTE:**
-> To deploy to Azure App Service use the "" to configure the ***TokenIssuer*** no code modification is needed.
-> [[images/appservice_settings.png]]
+> To deploy to Azure App Service use the "Application settings" under "Settings->Configuration" to configure the ***TokenIssuer***.
+> No modification to the code is needed.
+[[images/appservice_settings.png]]
