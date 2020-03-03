@@ -45,7 +45,3 @@ The SCIM endpoints are secured, before you connecting you need to get a security
 Use "Get Key" from the Postman Collection to send a GET request to the token endpoint and retrieve the security token (the resulting token will be stored in the "token" variable and used in the subsequent requests).
 
 [[/images/postman_getkey.png]]
-
-# Testing Users
-
-# Testing Groups
