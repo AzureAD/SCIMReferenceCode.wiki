@@ -8,14 +8,21 @@ Test the solution locally using the steps described in [Test Your SCIM Endpoint]
 
 1. Open Visual Studio and sign into the account that has access to your hosting resources.
 2. While in the **Microsoft.SCIM.sln** view, right-click the **Microsoft.SCIM.WebHostSample** file in the Solution Explorer and select **"Publish"**.
+
     [[images/CloudPublish.png]]
+
 3. Click create profile. Make sure **App Service** and **"Create new"** is selected.
+
     [[images/CloudPublish2.png]]
+
 4. Walk through the options in the dialog.
 5. Rename the app to a desired name of your choice. The name is used for both the app name and the SCIM Endpoint URL.
+
     [[images/CloudPublish3.png]]
+
 6. Select the resource group and plan you would like to use and click **"Publish"**.
 7. Navigate to the application in **Azure App Services** > **Configuration**, click on **New application setting** to add the ***Token__TokenIssuer*** setting with the value "https://sts.windows.net/***tenant_id***/" (replace ***tenant_id*** by your Azure AD tenant id).
+
     [[images/appservice_settings.png]]
 
 That's it! Your SCIM endpoint is now published and you can use the Azure App Service URL to [Test Your SCIM Endpoint](Test-Your-SCIM-Endpoint) your SCIM endpoint.
