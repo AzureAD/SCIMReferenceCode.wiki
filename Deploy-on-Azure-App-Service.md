@@ -15,8 +15,8 @@ Test the solution locally using the steps described in [Test Your SCIM Endpoint]
 5. Rename the app to a desired name of your choice. The name is used for both the app name and the SCIM Endpoint URL.
     [[images/CloudPublish3.png]]
 6. Select the resource group and plan you would like to use and click **"Publish"**.
-7. Navigate to the application in **Azure App Services** > **Configuration**, click on ** ** to add the environment variable ***Token__TokenIssuer***.
-    [[]]
+7. Navigate to the application in **Azure App Services** > **Configuration**, click on **New application setting** to add the ***Token__TokenIssuer*** setting with the value "https://sts.windows.net/***tenant_id***/" (replace ***tenant_id*** by your Azure AD tenant id).
+    [[images/appservice_settings.png]]
 
 That's it! Your SCIM endpoint is now published and you can use the Azure App Service URL to [Test Your SCIM Endpoint](Test-Your-SCIM-Endpoint) your SCIM endpoint.
 
