@@ -14,7 +14,7 @@ Use the samples provided in this Github project to develop your SCIM endpoint.
 
 ## Deploying your SCIM endpoint
 
-You can deploy your SCIM endpoint locally, host it in Azure, or any cloud provider that you choose. We've outlined some [simple steps](https://github.com/AzureAD/SCIMReferenceCode/wiki/Deploy-on-Azure-App-Service) to deploy your SCIM endpoint using Azure App ervice.
+You can deploy your SCIM endpoint locally, host it in Azure, or any cloud provider that you choose. We've outlined some [simple steps](https://github.com/AzureAD/SCIMReferenceCode/wiki/Deploy-on-Azure-App-Service) to deploy your SCIM endpoint using Azure App Service.
 
 ## Testing your SCIM endpoint
 
