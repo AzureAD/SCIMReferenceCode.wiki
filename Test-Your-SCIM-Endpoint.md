@@ -2,7 +2,7 @@
 
 Provided below are test cases that you can use to ensure that your SCIM endpoint is compliant with the SCIM RFC.
 
-All the endpoints are are at the **{host}/scim/** directory and can be interacted with standard HTTP requests. The **/scim/** route can be modified in the **ControllerConstant.cs** file located in **AzureADProvisioningSCIMreference > ScimReferenceApi > Controllers**.
+All the endpoints are are at the **{host}/scim/** directory and can be interacted with standard HTTP requests. The **/scim/** route can be modified in the **ControllerConstant.cs** file located in **AzureADProvisioningSCIMreference > ScimReferenceApi > Controllers**. You can use http endpoints for testing locally, but the Azure AD provisioning service requires that your endpoint supports HTTPS.
 
 ## Run the Solution Locally
 
