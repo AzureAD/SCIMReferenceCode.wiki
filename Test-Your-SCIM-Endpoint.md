@@ -25,19 +25,19 @@ All the endpoints are are at the **{host}/scim/** directory and can be interacte
         |---|---|
         |Server|localhost|
         |Port|:44359 (* Don't forget the ':')|
-        |API|scim|
+        |Api|scim|
     * **If running the project locally using Kestrel**:
         |Variable|Value|
         |---|---|
         |Server|localhost|
         |Port|:5001 (* Don't forget the ':')|
-        |API|scim|
+        |Api|scim|
     * **If hosting the endpoint in Azure**:
         |Variable|Value|
         |---|---|
         |Server|(Input your SCIM URL)|
         |Port|(* leave it blank)|
-        |API|scim|
+        |Api|scim|
 
 ## Run the Postman Tests
 
