@@ -4,7 +4,19 @@
 
 ## What is SCIM
 
-[SCIM](https://aka.ms/scimoverview) is a standardized definition of two endpoints – a /Users endpoint and a /Groups endpoint. Using common REST verbs to create, update, and delete objects, and a pre-defined schema for common attributes like group name, username, first name, last name and email, apps that offer a SCIM 2.0 REST API can reduce or eliminate the pain of working with a proprietary user management API. For example, any compliant SCIM client knows how to make an HTTP POST of a JSON object to the /Users endpoint to create a new user entry. This means that, instead of every app creating a slightly different API that does the same basic thing but requires proprietary code to call, apps can conform to the SCIM standard and instantly take advantage of pre-existing clients, tools and code.
+The System for Cross-domain Identity Management (SCIM) specification
+   is an HTTP-based protocol that makes managing identities in multi-
+   domain scenarios easier to support via a standardized service.
+   Examples include, but are not limited to, enterprise-to-cloud service
+   providers and inter-cloud scenarios.  The specification suite seeks
+   to build upon experience with existing schemas and deployments,
+   placing specific emphasis on simplicity of development and
+   integration, while applying existing authentication, authorization,
+   and privacy models.  SCIM's intent is to reduce the cost and
+   complexity of user management operations by providing a common user
+   schema, an extension model, and a service protocol.
+
+[SCIM](https://aka.ms/scimoverview) definition of two endpoints – a /Users endpoint and a /Groups endpoint. Using common REST verbs to create, update, and delete objects, and a pre-defined schema for common attributes like group name, username, first name, last name and email, apps that offer a SCIM 2.0 REST API can reduce or eliminate the pain of working with a proprietary user management API. For example, any compliant SCIM client knows how to make an HTTP POST of a JSON object to the /Users endpoint to create a new user entry. This means that, instead of every app creating a slightly different API that does the same basic thing but requires proprietary code to call, apps can conform to the SCIM standard and instantly take advantage of pre-existing clients, tools and code.
 
 ## Developing your SCIM endpoint
 
